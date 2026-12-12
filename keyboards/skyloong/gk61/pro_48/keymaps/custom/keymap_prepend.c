@@ -5,19 +5,16 @@
 
 #include "../adaptive_keys.h"
 
-const uint16_t PROGMEM magic_combo[] = {KC_SPC, KC_E, COMBO_END};
-combo_t key_combos[] = {
-    COMBO(magic_combo, KC_ADAPTIVE_MAGIC),
-};
-
-const key_override_t semicolon_colon_key_override = ko_make_basic(MOD_MASK_SHIFT, KC_COLN, KC_SCLN);
-const key_override_t slash_question_key_override = ko_make_basic(MOD_MASK_SHIFT, KC_QUES, KC_SLSH);
-const key_override_t quote_key_override = ko_make_basic(MOD_MASK_SHIFT, KC_DQUO, KC_QUOT);
+const key_override_t override1 = ko_make_basic(MOD_MASK_SHIFT, KC_DOT, KC_LPRN);
+const key_override_t override2 = ko_make_basic(MOD_MASK_SHIFT, KC_MINS, KC_SLSH);
+const key_override_t override3 = ko_make_basic(MOD_MASK_SHIFT, KC_COMM, KC_RPRN);
+const key_override_t override4 = ko_make_basic(MOD_MASK_SHIFT, KC_QUES, KC_EXLM);
 
 const key_override_t *key_overrides[] = {
-    &semicolon_colon_key_override,
-    &slash_question_key_override,
-    &quote_key_override
+    &override1,
+    &override2,
+    &override3,
+    &override4
 };
 
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
