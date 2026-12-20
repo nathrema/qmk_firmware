@@ -140,8 +140,19 @@ bool process_adaptive_swap(uint16_t keycode, const keyrecord_t *record) {
 #define SWAP(...)
 #include "adaptive_keys.def"
     }
+
     prior_saved_mods = get_mods();
-    prior_keycode = keycode;
+
+    if (!should_process_key && second != KC_NO) {
+#ifdef TRANSITIVE_ADAPTIVE
+        prior_keycode = second;
+#endif
+#ifndef TRANSITIVE_ADAPTIVE
+        prior_keycode = keycode;
+#endif
+    } else {
+        prior_keycode = keycode;
+    }
   }
   return should_process_key;
 }

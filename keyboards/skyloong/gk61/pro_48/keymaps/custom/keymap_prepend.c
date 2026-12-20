@@ -17,6 +17,7 @@ const key_override_t *key_overrides[] = {
     &override4
 };
 
+
 bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     if (!process_adaptive_swap(keycode, record)) { return false; }
     if (!process_adaptive_magic(keycode, record)) { return false; }

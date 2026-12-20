@@ -25,6 +25,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 //#define QUICK_TAP_TERM 0
 #define TAPPING_TERM 150
 #define SPLIT_USB_DETECT
+#define NKRO_DEFAULT_ON true
 
 #define MK_3_SPEED
 #define MK_MOMENTARY_ACCEL

@@ -1,2 +1,11 @@
-ON_ALL(KC_SPC);
+ON(2, KC_N);
+SWAP(KC_D, KC_R);
 
+ON(2, KC_K);
+SWAP(KC_E, KC_C);
+
+ON(2, KC_E);
+SWAP(KC_E, KC_U);
+
+ON(2, KC_T);
+SWAP(KC_T, KC_P);
